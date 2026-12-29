@@ -57,7 +57,7 @@ def export_session_pdf(analytics: dict[str, Any], *, fallback_dir: Path) -> dict
 
     export_dir = _resolve_export_dir(fallback_dir)
     stamp = datetime.now().strftime("%Y%m%d_%H%M%S")
-    file_name = f"MockInterview_Report_{_safe_slug(session['title'])}_{stamp}.pdf"
+    file_name = f"InterviewSimulator_Report_{_safe_slug(session['title'])}_{stamp}.pdf"
     out_path = export_dir / file_name
 
     doc = SimpleDocTemplate(
@@ -101,7 +101,7 @@ def export_session_pdf(analytics: dict[str, Any], *, fallback_dir: Path) -> dict
     )
 
     story: list[Any] = []
-    story.append(Paragraph("Mock Interview &amp; Feedback Report", title_style))
+    story.append(Paragraph("Interview Simulator — Feedback Report", title_style))
     story.append(
         Paragraph(
             f"<b>{html.escape(session['title'])}</b> &nbsp;|&nbsp; Role: {html.escape(session['target_role'])} "

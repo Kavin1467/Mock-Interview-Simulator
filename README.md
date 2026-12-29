@@ -1,4 +1,8 @@
-# Mock Interview & Feedback Simulator
+<p align="center">
+  <img src="build/logo-readme.png" alt="Interview Simulator Logo" width="112" />
+</p>
+
+# Interview Simulator
 
 An offline-capable, privacy-first Windows desktop application (`.exe` NSIS installer) that ingests your own **Resume/CV, Job Description, Project Reports, and Study Notes** to run realistic technical and behavioral interviews with real-time scoring across three pillars:
 

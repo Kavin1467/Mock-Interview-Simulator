@@ -39,7 +39,7 @@ def create_app(
             app_instance.state.tts_service.shutdown()
 
     app = FastAPI(
-        title="Mock Interview Simulator AI Sidecar",
+        title="Interview Simulator AI Sidecar",
         version=cfg.app_version,
         lifespan=lifespan,
     )

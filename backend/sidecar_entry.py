@@ -37,7 +37,7 @@ def configure_logging(logs_dir: Path) -> None:
 
 
 def parse_args() -> argparse.Namespace:
-    parser = argparse.ArgumentParser(description="Mock Interview Simulator FastAPI Sidecar")
+    parser = argparse.ArgumentParser(description="Interview Simulator FastAPI Sidecar")
     parser.add_argument("--host", default="127.0.0.1", help="Bind host (always loopback)")
     parser.add_argument("--port", type=int, default=8765, help="Bind port")
     parser.add_argument(

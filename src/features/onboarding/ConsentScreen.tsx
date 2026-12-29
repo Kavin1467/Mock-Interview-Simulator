@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
-import { Camera, FileLock2, Mic, ShieldCheck, ArrowRight, VideoOff } from 'lucide-react';
+import { Camera, FileLock2, Mic, ArrowRight, VideoOff } from 'lucide-react';
+import logoPng from '@/assets/logo.png';
 import { useAppStore } from '@/stores/useAppStore';
 
 export const ConsentScreen: React.FC = () => {
@@ -11,16 +12,18 @@ export const ConsentScreen: React.FC = () => {
   return (
     <div className="flex h-full items-center justify-center bg-surface-950 p-6">
       <div className="panel w-full max-w-2xl p-8">
-        <div className="flex items-center gap-3">
-          <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-emerald-500/15 text-emerald-400 ring-1 ring-emerald-500/30">
-            <ShieldCheck className="h-6 w-6" />
-          </div>
+        <div className="flex items-center gap-4">
+          <img
+            src={logoPng}
+            alt="Interview Simulator logo"
+            className="h-14 w-14 shrink-0 rounded-2xl shadow-lg shadow-indigo-950/60"
+          />
           <div>
             <h1 className="text-xl font-semibold text-slate-100">
-              Privacy-First Local Processing Consent
+              Welcome to Interview Simulator
             </h1>
             <p className="text-sm text-slate-400">
-              Mock Interview &amp; Feedback Simulator runs on your Windows PC.
+              Privacy-first local processing — everything runs right on your Windows PC.
             </p>
           </div>
         </div>

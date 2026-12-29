@@ -37,7 +37,8 @@ function createMainWindow(): BrowserWindow {
     minWidth: 1024,
     minHeight: 680,
     backgroundColor: '#07090f',
-    title: 'Mock Interview & Feedback Simulator',
+    title: 'Interview Simulator',
+    icon: path.join(__dirname, '..', 'build', 'icon.ico'),
     autoHideMenuBar: true,
     show: false,
     webPreferences: {
@@ -73,7 +74,7 @@ function createMainWindow(): BrowserWindow {
 }
 
 app.whenReady().then(async () => {
-  logger.info('Starting Mock Interview Simulator desktop shell', { dataDir });
+  logger.info('Starting Interview Simulator desktop shell', { dataDir });
 
   sidecarManager = new SidecarManager(dataDir, logger, broadcastSidecarStatus);
   registerIpcHandlers(dataDir, sidecarManager, logger);

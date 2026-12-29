@@ -97,6 +97,7 @@ exe = EXE(
     [],
     exclude_binaries=True,
     name="interview-sidecar",
+    icon=str(backend_root.parent / "build" / "icon.ico"),
     debug=False,
     bootloader_ignore_signals=False,
     strip=False,

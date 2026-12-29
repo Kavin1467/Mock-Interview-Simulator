@@ -13,6 +13,7 @@ import {
 import { useAppStore } from '@/stores/useAppStore';
 import { useDocumentStore } from '@/stores/useDocumentStore';
 import { useSessionStore } from '@/stores/useSessionStore';
+import logoPng from '@/assets/logo.png';
 import type { NavTab } from '@/types/api';
 
 const NAV_ITEMS: { id: NavTab; label: string; icon: React.ComponentType<{ className?: string }> }[] = [
@@ -34,12 +35,14 @@ export const Sidebar: React.FC = () => {
   return (
     <aside className="flex h-full w-64 shrink-0 flex-col border-r border-slate-800/80 bg-surface-900">
       <div className="flex items-center gap-3 border-b border-slate-800/80 px-5 py-4">
-        <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-brand-600/20 text-brand-400 ring-1 ring-brand-500/30">
-          <Mic className="h-5 w-5" />
-        </div>
+        <img
+          src={logoPng}
+          alt="Interview Simulator logo"
+          className="h-9 w-9 shrink-0 rounded-xl shadow-md shadow-indigo-950/60"
+        />
         <div className="min-w-0">
-          <div className="truncate text-sm font-semibold text-slate-100">Mock Interview</div>
-          <div className="truncate text-[11px] text-slate-400">Feedback Simulator</div>
+          <div className="truncate text-sm font-semibold text-slate-100">Interview Simulator</div>
+          <div className="truncate text-[11px] text-slate-400">AI Interview Coach</div>
         </div>
       </div>
 

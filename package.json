@@ -1,7 +1,7 @@
 {
-  "name": "mock-interview-simulator",
+  "name": "interview-simulator",
   "version": "0.1.0",
-  "description": "Offline-capable AI-powered Mock Interview & Feedback Simulator desktop application",
+  "description": "Interview Simulator — offline-capable, AI-powered desktop mock interview and feedback simulator",
   "author": "Mini Capstone Team",
   "private": true,
   "main": "dist-electron/main.js",
