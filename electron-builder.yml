@@ -1,0 +1,36 @@
+appId: com.capstone.mockinterviewsimulator
+productName: Mock Interview Simulator
+directories:
+  output: release
+  buildResources: build
+
+files:
+  - dist/**/*
+  - dist-electron/**/*
+  - package.json
+
+asar: true
+
+extraResources:
+  - from: backend/dist/interview-sidecar
+    to: sidecar
+    filter:
+      - "**/*"
+
+win:
+  target:
+    - target: nsis
+      arch:
+        - x64
+  icon: build/icon.ico
+  artifactName: "${productName}-Setup-${version}-${arch}.${ext}"
+
+nsis:
+  oneClick: false
+  perMachine: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: Mock Interview Simulator
+  deleteAppDataOnUninstall: false
+  differentialPackage: true

@@ -1,0 +1,24 @@
+# Phase 1 — Core FastAPI Sidecar & Local SQLite Persistence
+fastapi>=0.115.0,<1.0.0
+uvicorn[standard]>=0.32.0,<1.0.0
+pydantic>=2.9.0,<3.0.0
+python-multipart>=0.0.12,<1.0.0
+
+# Phase 2 — Document Parsing & Local RAG Engine
+pymupdf>=1.24.0
+python-docx>=1.1.2
+faiss-cpu>=1.9.0
+numpy>=1.26.0
+# Optional heavy dense-embedding upgrade (install with CPU-only PyTorch wheel to keep bundle small):
+# sentence-transformers>=3.3.0
+
+# Phase 3 — Computer Vision & Behavior Analysis
+opencv-python-headless>=4.10.0
+mediapipe>=0.10.18
+
+# Phase 4 — Voice STT / TTS
+faster-whisper>=1.1.0
+pyttsx3>=2.98
+
+# Phase 6 — PDF Report Export
+reportlab>=4.2.5

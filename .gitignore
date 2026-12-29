@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+.venv/
+backend/.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Builds & packaging
+dist/
+dist-electron/
+release/
+backend/build/
+backend/dist/
+
+# Logs & local data
+*.log
+*.db
+*.db-wal
+*.db-shm
+.env
+.env.local
+secrets.enc
