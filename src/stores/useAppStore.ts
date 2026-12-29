@@ -108,7 +108,7 @@ export const useAppStore = create<AppState>((set, get) => ({
         void get().refreshCapabilities();
       }
 
-      const unsubscribe = window.electronAPI.onSidecarStatus((next) => {
+      const unsubscribe = window.electronAPI.onSidecarStatus((next: SidecarInfo) => {
         configureApiClient(next.baseUrl, next.token);
         set({ sidecar: next });
         if (next.state === 'ready') {
